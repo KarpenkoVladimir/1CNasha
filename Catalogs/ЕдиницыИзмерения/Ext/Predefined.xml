@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="6860f9c1-2bec-4361-8117-215b4d34c2e1">
+		<Name>Грамм</Name>
+		<Code>000000001</Code>
+		<Description>Грамм</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="1fc7b8f8-ae66-4819-b182-9381a145715e">
+		<Name>Штука</Name>
+		<Code>000000002</Code>
+		<Description>Штука</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

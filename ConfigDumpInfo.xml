@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Валюты" id="d7661699-facd-47eb-87a8-116f5d378b49" configVersion="c9251416ad4d724993a6e6af56c0562e00000000"/>
+		<Metadata name="Catalog.ЕдиницыИзмерения" id="a8358683-ffc1-4456-abfd-04ad128cb7e7" configVersion="8358e92d9f770c42a336f7b2cee9727200000000">
+			<Metadata name="Catalog.ЕдиницыИзмерения.Attribute.Реквизит1" id="a31329ff-94c6-4c2a-aa0f-34f1591556b1"/>
+		</Metadata>
+		<Metadata name="Catalog.ЕдиницыИзмерения.Form.ФормаЭлемента" id="62a8fd6e-59e7-4f93-b425-e0b16aa0eb9b" configVersion="86d273dce6fba54db924fab016ef538f00000000"/>
+		<Metadata name="Catalog.ЕдиницыИзмерения.Form.ФормаЭлемента.Form" id="62a8fd6e-59e7-4f93-b425-e0b16aa0eb9b.0" configVersion="85fb9bd50763b446a1ff3acfce79339100000000"/>
+		<Metadata name="Catalog.ЕдиницыИзмерения.Predefined" id="a8358683-ffc1-4456-abfd-04ad128cb7e7.1c" configVersion="6620c514ff44614283252ff34ee61f9d00000000"/>
+		<Metadata name="Catalog.КонтактныеЛица" id="f9ff1103-a4e7-4e50-b328-61840b25260c" configVersion="db09945c343be14da0a87507c8951ada00000000">
+			<Metadata name="Catalog.КонтактныеЛица.Attribute.Телефон" id="f6dc53e1-3a7d-49f8-92b6-dae724ce072c"/>
+		</Metadata>
+		<Metadata name="Catalog.Контрагенты" id="ddd9f75b-a8f2-4139-ab47-41ecb23c2b57" configVersion="9e5b181c71173c4b8228c2b96d8d36e000000000">
+			<Metadata name="Catalog.Контрагенты.Command.Команда1" id="4b479950-3045-4744-83e1-a68360bb9968"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ДатаРождения" id="6edf388c-5413-472a-b4fd-3260707f0fb9"/>
+			<Metadata name="Catalog.Контрагенты.Command.Команда2" id="926c680b-39f5-4b6c-8f52-06b470b2fe09"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ТипКонтрагента" id="9e407228-f6b6-41e6-a8fc-aef61727d355"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="f65ad338-2c00-4fe3-a168-9a090420a9c0"/>
+		</Metadata>
+		<Metadata name="Catalog.Контрагенты.Command.Команда1.CommandModule" id="4b479950-3045-4744-83e1-a68360bb9968.2" configVersion="e1b2a77b752a45459d04b13bff40512d00000000"/>
+		<Metadata name="Catalog.Контрагенты.Command.Команда2.CommandModule" id="926c680b-39f5-4b6c-8f52-06b470b2fe09.2" configVersion="2125502b252dfb4a81b7c85f92f4de5c00000000"/>
+		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлемента" id="1bbcba4a-3003-4178-a417-e53de8cbdcf8" configVersion="cf058f9482993f4398e1db12dee22ac700000000"/>
+		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлемента.Form" id="1bbcba4a-3003-4178-a417-e53de8cbdcf8.0" configVersion="1db2aca886615a41ba275bb4bab34ca600000000"/>
+		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлемента1" id="6b89b7d5-e135-4235-a8e5-a958c4cfbf2e" configVersion="4d614564d9be774b8943e9463fe5abd500000000"/>
+		<Metadata name="Catalog.Контрагенты.Form.ФормаЭлемента1.Form" id="6b89b7d5-e135-4235-a8e5-a958c4cfbf2e.0" configVersion="4a68438fe9142148a476a0b21dfca4c100000000"/>
+		<Metadata name="Catalog.Контрагенты.ObjectModule" id="ddd9f75b-a8f2-4139-ab47-41ecb23c2b57.0" configVersion="9564eb6151c3a544808d001b7f47d38c00000000"/>
+		<Metadata name="Catalog.Номенклатура" id="b3c9f7d6-0fa2-4481-9807-47985c7459b1" configVersion="36f544d361cfd64caff72c53b23ecbf900000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.ЦенаПродажи" id="12578218-7749-42da-8b62-c31b74a74799"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ЦенаПокупки" id="171d6517-35e7-4e5b-b6ff-58bfe29ebd98"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="46b3c527-6a54-4be3-84bb-11b63afd2bf2"/>
+		</Metadata>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаСписка" id="6ca59f48-753b-49d1-848f-899e341c8340" configVersion="d1557e2e59b45d4f91b857c9789db35900000000"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаСписка.Form" id="6ca59f48-753b-49d1-848f-899e341c8340.0" configVersion="202c389b53eb304199d527ea2d0aea5100000000"/>
+		<Metadata name="Catalog.Номенклатура.ObjectModule" id="b3c9f7d6-0fa2-4481-9807-47985c7459b1.0" configVersion="961f148f4d185548b8dda5d5bc9df5a700000000"/>
+		<Metadata name="Catalog.Подразделения" id="ead3c617-1558-4a2b-875f-9eb64fba938c" configVersion="02771ef04e9381449af299d6bb52710c00000000"/>
+		<Metadata name="Catalog.Склады" id="e4e6602a-e0f8-4244-8966-92468f421fda" configVersion="08f3cb4fd8efda47a7531046b486f1ed00000000"/>
+		<Metadata name="Catalog.Сотрудники" id="1f76b4cf-0c0b-4091-8503-1d607a071e9c" configVersion="9dc1fc152d20bc4e8187a879d4cddde300000000">
+			<Metadata name="Catalog.Сотрудники.Attribute.Подразделение" id="13e890e4-41cb-4c82-a0f7-5a64099c4abd"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Имя" id="27b777c3-e807-495b-8d35-6a4dabe2c697"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Отчество" id="2f705859-d4f5-475f-9d99-33a63d0b0ab4"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Фамилия" id="74f65263-c381-4477-892a-eeab8bf35567"/>
+			<Metadata name="Catalog.Сотрудники.TabularSection.Дети.Attribute.ФИО" id="91e523e6-7941-4720-9fa1-b01ba3c9d2de"/>
+			<Metadata name="Catalog.Сотрудники.TabularSection.Дети" id="966d741e-ea8a-4e12-9ab3-932f9f628e77"/>
+			<Metadata name="Catalog.Сотрудники.TabularSection.Дети.Attribute.ДатаРождения" id="d1ff6090-eb1b-41c9-9125-ecd0d377c342"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Пол" id="f3c3b339-522e-4d6a-ba32-b8f6595d4b3c"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.ДатаРождения" id="fbb8a579-bfdd-48ec-986d-5b278c0fd804"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаСписка" id="27e80393-2483-4886-a5be-e6c6851211b6" configVersion="fe8c3b13264d5e439d7245af4b19bc3800000000"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаСписка.Form" id="27e80393-2483-4886-a5be-e6c6851211b6.0" configVersion="fdbde4e1b54c124f90e4958a169e522500000000"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента" id="de092c19-ebd5-4d8f-a8b7-085157d28a6a" configVersion="f233d5a292c75e47b857b482c34732d400000000"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента.Form" id="de092c19-ebd5-4d8f-a8b7-085157d28a6a.0" configVersion="731a86c20ae9684393d11dd62658eaa100000000"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлементаУпр" id="349837ff-354a-4e6f-bfeb-441417ad2d0f" configVersion="86672cda08be6543a2f8740aa13467f800000000"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлементаУпр.Form" id="349837ff-354a-4e6f-bfeb-441417ad2d0f.0" configVersion="fa8f3b8f43f22e4ba66c880dbdd7610e00000000"/>
+		<Metadata name="Catalog.Сотрудники.ObjectModule" id="1f76b4cf-0c0b-4091-8503-1d607a071e9c.0" configVersion="af131de9d45076438f334537a81b093b00000000"/>
+		<Metadata name="Catalog.Сотрудники.Template.КарточкаСотрудника" id="2c95e327-0199-41d1-acde-d88a59c3f291" configVersion="1e0d918b307bdf44bc6925269cc3511200000000"/>
+		<Metadata name="Catalog.Сотрудники.Template.КарточкаСотрудника.Template" id="2c95e327-0199-41d1-acde-d88a59c3f291.0" configVersion="a2716e9cf6a8434c88318244c8f961ef00000000"/>
+		<Metadata name="CommandGroup.Администрирование" id="02f19c07-dfd7-44af-92a2-5f6361e98fc7" configVersion="ae571404a0f25d46801e3b128be9a6e200000000"/>
+		<Metadata name="CommandGroup.Печать" id="31e97cdc-8793-4de7-9733-badac3e5c816" configVersion="51d852a33a8ae0449308d3f10115c19700000000"/>
+		<Metadata name="CommonCommand.Склады2" id="1ac19dc6-fbf2-4128-aff3-7e3d938b03ac" configVersion="4ead330b6d7bdd498171d854543e6cb100000000"/>
+		<Metadata name="CommonCommand.Склады2.CommandModule" id="1ac19dc6-fbf2-4128-aff3-7e3d938b03ac.2" configVersion="a762f683bdf02a41b4fcc86ff009a69a00000000"/>
+		<Metadata name="CommonForm.ФормаКонстант" id="7b949035-8318-47fd-bfce-7512b49faa5e" configVersion="c1a645af8f3aa44aad958608d3f03b1900000000"/>
+		<Metadata name="CommonForm.ФормаКонстант.Form" id="7b949035-8318-47fd-bfce-7512b49faa5e.0" configVersion="74929c2ca2b5514fac6cce41876422b400000000"/>
+		<Metadata name="CommonForm.ФормаКонстантУпр" id="b4d622f8-e0c1-4e8b-b209-99d03904d07d" configVersion="a2f6a8d7bddab046aff63b1a5206656900000000"/>
+		<Metadata name="CommonForm.ФормаКонстантУпр.Form" id="b4d622f8-e0c1-4e8b-b209-99d03904d07d.0" configVersion="f9e64782766b3e48b36c11ac262756c100000000"/>
+		<Metadata name="CommonModule.НашМодульКлиентСервер" id="8dda7d23-cc4b-4c27-8493-79522d24f072" configVersion="435f1c6cbdbe074a82bb70da5d70161b00000000"/>
+		<Metadata name="CommonModule.НашМодульКлиентСервер.Module" id="8dda7d23-cc4b-4c27-8493-79522d24f072.0" configVersion="bf7cf616f6e8e64c9640a6a19acc8ef500000000"/>
+		<Metadata name="CommonModule.НашМодульСервер" id="47782f9c-8ab2-4743-b0af-5a19b37af38a" configVersion="f1dc719ead517f4aada608aa9146494600000000"/>
+		<Metadata name="CommonModule.НашМодульСервер.Module" id="47782f9c-8ab2-4743-b0af-5a19b37af38a.0" configVersion="c563ee34c4c4cd439d3c111f94f060b800000000"/>
+		<Metadata name="CommonModule.ОбщийМодульДляЗапретаПроводки" id="6575c7e7-e921-48b6-9f4d-8f8859c4a5fa" configVersion="fe39e099b7b79a43b2c43fb293a80fe000000000"/>
+		<Metadata name="CommonModule.ОбщийМодульДляЗапретаПроводки.Module" id="6575c7e7-e921-48b6-9f4d-8f8859c4a5fa.0" configVersion="9097578de83e6842a183461c7d61d87600000000"/>
+		<Metadata name="Configuration.Конфигурация" id="decd4337-5aa5-42b7-b2ee-3ec867871e90" configVersion="2702639ec43e1944a4fda1fa24324ca800000000"/>
+		<Metadata name="Configuration.Конфигурация.ClientApplicationInterface" id="06497b85-7682-4cd2-8223-1dfeccca2347.b" configVersion="1719fb6d07ea3f4087fbafdc4a6541e000000000"/>
+		<Metadata name="Configuration.Конфигурация.CommandInterface" id="06497b85-7682-4cd2-8223-1dfeccca2347.a" configVersion="65901aa7b7fa514baaf747ade5a6f43000000000"/>
+		<Metadata name="Configuration.Конфигурация.OrdinaryApplicationModule" id="06497b85-7682-4cd2-8223-1dfeccca2347.0" configVersion="36527d28c69ea44fa4b0b54eb52647fe00000000"/>
+		<Metadata name="Constant.ДатаДляЗапрета" id="dd622b85-2dee-4f2e-8996-ed0acc2ad672" configVersion="19acdce8f1974a4eb233cd59630616e900000000"/>
+		<Metadata name="Constant.ЗаголовокСистемы" id="9576f160-773d-4c18-aeb1-27f890ff5d1e" configVersion="075003b798fdc84092c40e7566e098c600000000"/>
+		<Metadata name="Constant.ОсновнойСклад" id="9041257e-2e5e-49da-a7c1-1e6388513c2e" configVersion="bd1d345730f1c7438de53f1d5111d9eb00000000"/>
+		<Metadata name="Constant.УчетПоСкладам" id="42411776-0c06-46b6-879a-9012bd3cf692" configVersion="40e8e88e91a89548939ff873d9c00e4700000000"/>
+		<Metadata name="DataProcessor.РаботаСНоменклатурой" id="f114e6c4-90fe-4c10-9af5-41eb12878535" configVersion="376824e91c42f140aca57af08fc9ac9800000000">
+			<Metadata name="DataProcessor.РаботаСНоменклатурой.Attribute.ВидНоменклатуры" id="28c78c4c-b2c3-4ec6-bf7e-eb3d1fa1f71f"/>
+			<Metadata name="DataProcessor.РаботаСНоменклатурой.Attribute.Группа" id="fe02ef67-7d78-4121-be65-9dcfa7168cba"/>
+		</Metadata>
+		<Metadata name="DataProcessor.РаботаСНоменклатурой.Form.Форма" id="8fe37fb3-1b41-438c-8c50-c14d36fb3ae3" configVersion="d061f41721820c42a288bf3a345e6c1200000000"/>
+		<Metadata name="DataProcessor.РаботаСНоменклатурой.Form.Форма.Form" id="8fe37fb3-1b41-438c-8c50-c14d36fb3ae3.0" configVersion="b71be64023b19440af7e3f1fcb87892900000000"/>
+		<Metadata name="Document.ПоступлениеТоваров" id="defc376b-5884-4fd1-88af-5c57f6b9ba3d" configVersion="cc1f3d652bb1b34c92d32a683a0df3fc00000000">
+			<Metadata name="Document.ПоступлениеТоваров.Attribute.Контрагент" id="0064a25c-ea38-45c7-9e1a-524f23eebb8a"/>
+			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Количество" id="0c1c29cd-dcc9-4b64-b51a-161509458f36"/>
+			<Metadata name="Document.ПоступлениеТоваров.Attribute.Сотрудник" id="2d6067a2-ce3c-4d62-b82a-e13a92f23c2c"/>
+			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Цена" id="30f8107b-72ef-49de-90e9-31b081660252"/>
+			<Metadata name="Document.ПоступлениеТоваров.Attribute.КонтактноеЛицо" id="3712e36d-ab33-4c3b-8a97-d96be8f82788"/>
+			<Metadata name="Document.ПоступлениеТоваров.Attribute.Склад" id="71039793-32a4-4ad5-ae09-08d601c74ac5"/>
+			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары" id="a8abbae7-32aa-42db-9c5f-8df92c4a4083"/>
+			<Metadata name="Document.ПоступлениеТоваров.Attribute.СуммаДокумента" id="b1ddac0b-c8e2-426f-b567-8e4236c1dc79"/>
+			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Номенклатура" id="bb2f42df-66b0-4c15-8cdc-648bcb8a3735"/>
+			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Сумма" id="e538066a-260c-46b5-90e0-71b30d44cf04"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента" id="385f23a7-13df-46a2-a4b1-524f2c9fff31" configVersion="10b78516fb77cb469aa139e9d2922cd400000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокумента.Form" id="385f23a7-13df-46a2-a4b1-524f2c9fff31.0" configVersion="f641e62949baf24cac7d8eaa631a5bc000000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокументаУпр" id="1bf99e26-99a4-44c0-bfd8-990be59f31a9" configVersion="35ff7f2a9d89ab4f8b82fffed622c32f00000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.Form.ФормаДокументаУпр.Form" id="1bf99e26-99a4-44c0-bfd8-990be59f31a9.0" configVersion="8aae7957742d944e807183c63930318200000000"/>
+		<Metadata name="Document.ПоступлениеТоваров.ObjectModule" id="defc376b-5884-4fd1-88af-5c57f6b9ba3d.0" configVersion="9dfcb2eb34ac1e4ab132d4dfa22a889300000000"/>
+		<Metadata name="Document.ПродажаТоваров" id="ee33cc81-0643-42a3-b47f-23f29cf09b62" configVersion="3bc3314c704d054e99dac886c806854f00000000">
+			<Metadata name="Document.ПродажаТоваров.Attribute.СуммаДокумента" id="0ae79192-0725-4da0-9c4f-6e3be359c40c"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Услуги.Attribute.Номенклатура" id="28569670-d33a-4507-a5b7-9cc2ff20909f"/>
+			<Metadata name="Document.ПродажаТоваров.Attribute.Склад" id="2b462dbd-80a6-4b17-ab48-a9e2ffbe6c71"/>
+			<Metadata name="Document.ПродажаТоваров.Attribute.КонтактноеЛицо" id="2d449e1b-2a38-48eb-b4cd-018e583fbd70"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Товары" id="56f1054a-9f49-48b0-843b-f0a84694bdac"/>
+			<Metadata name="Document.ПродажаТоваров.Command.ПечатьАкта" id="98b0fc91-09cd-4c22-887f-89023dd782c7"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Товары.Attribute.Номенклатура" id="9cec5fe6-a16f-41f8-aab4-c67e412ccb96"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Услуги.Attribute.Цена" id="acf2bf35-6f35-4cb0-bc72-729a910c1460"/>
+			<Metadata name="Document.ПродажаТоваров.Command.ПечатьНакладной" id="bf5cbd61-3375-47a8-a386-4ce012b40a23"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Услуги" id="c3560479-4225-4375-9e87-b3ade3e3179f"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Товары.Attribute.Количество" id="c632b2da-3a97-4769-b134-d385e4fcd45c"/>
+			<Metadata name="Document.ПродажаТоваров.Attribute.Контрагент" id="daf99b5a-8151-43aa-8143-0ceca3393d1c"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Услуги.Attribute.Сумма" id="eeff6ceb-072b-4215-a63e-a6363751972f"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Услуги.Attribute.Количество" id="f17dbf1f-207d-48ef-8a42-b96aa7296465"/>
+			<Metadata name="Document.ПродажаТоваров.Attribute.Сотрудник" id="f5e18fd8-6004-44b9-b115-a80e34f4b2ec"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Товары.Attribute.Цена" id="f642d19e-ea5a-42a4-a071-89590c77e118"/>
+			<Metadata name="Document.ПродажаТоваров.TabularSection.Товары.Attribute.Сумма" id="fc018740-475e-452b-8932-eda87976675d"/>
+		</Metadata>
+		<Metadata name="Document.ПродажаТоваров.Command.ПечатьАкта.CommandModule" id="98b0fc91-09cd-4c22-887f-89023dd782c7.2" configVersion="cba95076baab4d43a5af8123acd0ff5b00000000"/>
+		<Metadata name="Document.ПродажаТоваров.Command.ПечатьНакладной.CommandModule" id="bf5cbd61-3375-47a8-a386-4ce012b40a23.2" configVersion="19a1c752e8f0da40946589e413175f9800000000"/>
+		<Metadata name="Document.ПродажаТоваров.Form.ФормаДокументаУпр" id="32b6e84e-8add-4a6b-92af-717edd9874bf" configVersion="5d6df5212a69eb43b2392cc4f3277b8c00000000"/>
+		<Metadata name="Document.ПродажаТоваров.Form.ФормаДокументаУпр.Form" id="32b6e84e-8add-4a6b-92af-717edd9874bf.0" configVersion="a50b1b67fa17bb40b34eb1e2bbcd82fe00000000"/>
+		<Metadata name="Document.ПродажаТоваров.Form.ФормаДокументаУпр.Help" id="32b6e84e-8add-4a6b-92af-717edd9874bf.1" configVersion="3d4986835810da409700acdeb88ffb6b00000000"/>
+		<Metadata name="Document.ПродажаТоваров.Help" id="ee33cc81-0643-42a3-b47f-23f29cf09b62.1" configVersion="4c8233422b823c4083e9f05ca851116c00000000"/>
+		<Metadata name="Document.ПродажаТоваров.ManagerModule" id="ee33cc81-0643-42a3-b47f-23f29cf09b62.2" configVersion="4880f0f09b304949868b7cbcded24b6000000000"/>
+		<Metadata name="Document.ПродажаТоваров.ObjectModule" id="ee33cc81-0643-42a3-b47f-23f29cf09b62.0" configVersion="65304b7ce1e0a748a917f08e0526f07600000000"/>
+		<Metadata name="Document.ПродажаТоваров.Template.Акт" id="47b5ed07-8652-4cb6-b767-9871a716bb12" configVersion="7fa037b1ed559e4db8fd3a3b02a28ba300000000"/>
+		<Metadata name="Document.ПродажаТоваров.Template.Акт.Template" id="47b5ed07-8652-4cb6-b767-9871a716bb12.0" configVersion="81d2f52358281f42a2c9c5825bf4c0b200000000"/>
+		<Metadata name="Document.ПродажаТоваров.Template.Накладная" id="c1dbcc0e-bfba-49ae-a998-45cf8691f784" configVersion="5cf5db1399eb364eb47a5798a743cc4100000000"/>
+		<Metadata name="Document.ПродажаТоваров.Template.Накладная.Template" id="c1dbcc0e-bfba-49ae-a998-45cf8691f784.0" configVersion="d04fc03b2b557e45a2f9968b558aa3c400000000"/>
+		<Metadata name="DocumentJournal.СкладскиеДокументы" id="142dcc15-86e8-4a38-90c8-8ac24fb50bdc" configVersion="51240336352e2f4798ce74be5f7b509500000000">
+			<Metadata name="DocumentJournal.СкладскиеДокументы.Column.СуммаДокумента" id="3c95d6b6-2c5e-439a-85c2-ff314f83cad8"/>
+			<Metadata name="DocumentJournal.СкладскиеДокументы.Column.Контрагент" id="c629b8a1-ea28-4282-a5d9-8733ef9a6290"/>
+		</Metadata>
+		<Metadata name="Enum.ВидыНоменклатуры" id="9e6895fb-a1db-4df4-a89c-2d8035b603c4" configVersion="f2ed276a2c23d44ca8f767206db576a900000000">
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Услуга" id="464b80d7-31f2-4ff6-b7e2-4e372b799256"/>
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Материал" id="e7e88d26-6d66-453d-803d-725ab1ce129e"/>
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Товар" id="ec5284ed-74bc-4351-9aad-2d728717c9f0"/>
+		</Metadata>
+		<Metadata name="Enum.Пол" id="d4978c64-5ce6-4ea9-9b46-78b0695e553f" configVersion="7b104a249ce981409fb77dc1cdd3a28d00000000">
+			<Metadata name="Enum.Пол.EnumValue.Женский" id="b4bc37ba-7ff5-483e-b8e7-75273662eddd"/>
+			<Metadata name="Enum.Пол.EnumValue.Мужской" id="e005372b-a91f-4796-90fc-32c8e34cfed7"/>
+		</Metadata>
+		<Metadata name="Enum.ТипыКонтрагенетов" id="ed349094-d040-401a-bd5e-d7682b2cc72b" configVersion="39713e80864d4a44b6628e28d9a3428600000000">
+			<Metadata name="Enum.ТипыКонтрагенетов.EnumValue.ФизЛицо" id="1f35b389-589f-4b88-ae4e-3c827c5462f0"/>
+			<Metadata name="Enum.ТипыКонтрагенетов.EnumValue.ЮрЛицо" id="429a058d-2229-493f-99e6-bcd449fdc31a"/>
+		</Metadata>
+		<Metadata name="EventSubscription.ОбработкаНаименований" id="687c88a4-44b4-4c91-b8fc-3ca61cd0aa26" configVersion="3195af5aa21abb46b18095d4d66cf75200000000"/>
+		<Metadata name="EventSubscription.УстановкаДатыЗапрета" id="5af92d1a-38d8-4495-921e-c288cc676c0d" configVersion="081bcb2aae64ca4484101fcfd29460af00000000"/>
+		<Metadata name="FilterCriterion.ДокументыКонтрагента" id="abf59049-63d2-4533-b0f1-73c388ee73b4" configVersion="8ecbb3611313034ba110f8d9c14a55a600000000"/>
+		<Metadata name="InformationRegister.КурсыВалют" id="c70f2816-75be-47f0-8948-9d1c8ce216e3" configVersion="78d00e25941d6c45b735b0ab89a55e1800000000">
+			<Metadata name="InformationRegister.КурсыВалют.Resource.Курс" id="50d66c02-5340-460b-b95a-55dbcf266d07"/>
+			<Metadata name="InformationRegister.КурсыВалют.Dimension.Валюта" id="b01a383d-3a88-4a47-af18-36a1b586050b"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ЦеныПоставщиков" id="7eb260dc-c78b-429e-ae18-2306e40fe8f6" configVersion="4659d6862a7a804bbbf5fef0095e2e3d00000000">
+			<Metadata name="InformationRegister.ЦеныПоставщиков.Resource.Цена" id="07037dcf-0b00-486b-a7ee-06da01cefc3f"/>
+			<Metadata name="InformationRegister.ЦеныПоставщиков.Dimension.Контрагент" id="6f5454d6-cb2d-4138-8cf4-55ea38680491"/>
+			<Metadata name="InformationRegister.ЦеныПоставщиков.Dimension.Номенклатура" id="96b1aeff-e744-48fe-8dc2-054573bd40a9"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="472efe03-e152-4529-9aeb-0a4d66b1236d" configVersion="a9acf3624b09de4ba2b04a9246f5891b00000000"/>
+		<Metadata name="Subsystem.Закупки" id="105fbced-12d9-4d3c-a220-af3fbfc80b92" configVersion="f88f83e3b8492c4ca2d79b007b8547ca00000000"/>
+		<Metadata name="Subsystem.Закупки.Subsystem.Документы" id="4f7110b5-23ca-4926-ae8a-104f7a0b81ea" configVersion="2cece6283ccc1543b42017e606a625cb00000000"/>
+		<Metadata name="Subsystem.Закупки.Subsystem.Справочники" id="cc688416-8741-476a-b73e-6f3ea1d7216b" configVersion="dc3a2141b7c3d44692ea2ea96dd4937500000000"/>
+		<Metadata name="Subsystem.Общее" id="480cecf2-b977-4376-8017-5b1aae53d2ec" configVersion="48d02d219426a742878ef92aa334949700000000"/>
+		<Metadata name="Subsystem.Общее.Subsystem.Журналы" id="d7170894-12a8-485c-98dd-2f9027611cf0" configVersion="16dd0c45755435489e89b965b384709300000000"/>
+		<Metadata name="Subsystem.Общее.Subsystem.Справочники" id="b9944c5b-7ed9-41b7-9c9e-923103069a51" configVersion="045b21d0a47c354a85586610e256577e00000000"/>
+		<Metadata name="Subsystem.Продажи" id="3f248803-d878-4519-8792-63f579b22044" configVersion="d7ccf2d8ecfd174b80b68cea88957b0300000000"/>
+		<Metadata name="Subsystem.Продажи.Subsystem.Документы" id="2eb5cff5-5508-42d0-9743-cc857267fe42" configVersion="b70e0aff3b86f14896bfff9f0127f10400000000"/>
+		<Metadata name="Subsystem.Продажи.Subsystem.Справочники" id="bdfe580d-e05f-4ceb-862f-ad50b1f93c5c" configVersion="7ac596fd32b3f245be5600b6210f0d0d00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
